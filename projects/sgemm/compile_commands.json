@@ -1,0 +1,18 @@
+[
+  {
+    "directory": "/home/naci/projects/personal/gpu_stuff/projects/sgemm",
+    "file": "/home/naci/projects/personal/gpu_stuff/projects/sgemm/src/main.cu",
+    "arguments": [
+      "/usr/local/cuda/bin/nvcc",
+      "-std=c++20",
+      "-I/home/naci/projects/personal/gpu_stuff/projects/sgemm/include",
+      "-I/home/naci/projects/personal/gpu_stuff/projects/sgemm/src",
+      "-I/usr/local/cuda/include",
+      "-I/usr/local/cuda/include/cccl",
+      "-c",
+      "/home/naci/projects/personal/gpu_stuff/projects/sgemm/src/main.cu",
+      "-o",
+      "build/main.o"
+    ]
+  }
+]

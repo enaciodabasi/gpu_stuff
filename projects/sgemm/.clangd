@@ -1,0 +1,36 @@
+If:
+  PathMatch: .*\.(cu|cuh)$
+
+CompileFlags:
+  Add:
+    - -x
+    - cuda
+    - -std=c++20
+    - --cuda-path=/usr/local/cuda
+    - --cuda-gpu-arch=sm_89
+    - --no-cuda-version-check
+    - -I/usr/local/cuda/include
+    - -I/usr/local/cuda/include/cccl
+    - -I/home/naci/projects/personal/gpu_stuff/projects/sgemm/include
+    - -I/home/naci/projects/personal/gpu_stuff/projects/sgemm/src
+  Remove:
+    - -forward-unknown-to-host-compiler
+    - --generate-code=*
+    - -gencode=*
+    - -arch=*
+    - -Xcompiler=*
+    - -Xptxas=*
+    - --expt-relaxed-constexpr
+    - --extended-lambda
+    - -rdc=*
+    - --options-file
+    - -ccbin=*
+    - -ccbin
+    - -MD
+    - -MT
+    - -MF
+
+Diagnostics:
+  Suppress:
+    - variadic_device_fn
+    - attributes_not_allowed

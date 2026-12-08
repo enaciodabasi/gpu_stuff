@@ -1,0 +1,3 @@
+/home/naci/projects/personal/gpu_stuff/projects/sgemm/build/CMakeFiles/sgemm.dir
+/home/naci/projects/personal/gpu_stuff/projects/sgemm/build/CMakeFiles/edit_cache.dir
+/home/naci/projects/personal/gpu_stuff/projects/sgemm/build/CMakeFiles/rebuild_cache.dir
